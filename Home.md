@@ -2,14 +2,14 @@
 
 **Tasks to do **
 
- - Create a separate project using modulegen (7 extensions)
- - Leave Apparel and electronics for reference sites
+ - Create a separate project using modulegen (7 extensions) - DONE
+ - Leave Apparel and electronics for reference sites - DONE
  - Create 3 Brands - Gucci, Armani, Burberry
  - Products loaded for the above 3 brands (Hot Folders)
  - Product - Style - Size Variants structure
  - Stock loaded via separate feeds
  - Add Category 3 - Mens, Women, Kids and with in further 2 level category .. Jackets, Dresses
- - Create Base Store
+ - Create Base Store + Base Store for Regions like JP,ZH,DE - DONE 
  - Warehouse for Brands, Stock
  - Create Price Rows, Tax Rows (Using OOTB, Europe1)
  - Add Classification class for materialType, composition, etc  
